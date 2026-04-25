@@ -1,0 +1,1 @@
+# vkpaints-quotation-service
